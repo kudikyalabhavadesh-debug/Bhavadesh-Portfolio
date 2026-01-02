@@ -1,0 +1,311 @@
+bhavadesh-portfolio
+│
+├── index.html        (Home)
+├── about.html        (About Me)
+├── skills.html       (Skills)
+├── projects.html     (Projects)
+├── certifications.html
+├── contact.html
+│
+└── style.css         (Common Styling)
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f6f8;
+    color: #333;
+}
+
+header {
+    background-color: #0a3d62;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    background-color: #1e3799;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.container {
+    padding: 30px;
+    max-width: 900px;
+    margin: auto;
+    background-color: white;
+}
+
+h1, h2 {
+    color: #0a3d62;
+}
+
+footer {
+    background-color: #0a3d62;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 30px;
+}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Bhavadesh Kudikyala | Regulatory Affairs</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Bhavadesh Kudikyala</h1>
+    <p>M.Pharm – Regulatory Affairs | India & Global Markets</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="skills.html">Skills</a>
+    <a href="projects.html">Projects</a>
+    <a href="certifications.html">Certifications</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<div class="container">
+    <h2>Professional Summary</h2>
+    <p>
+        M.Pharm Regulatory Affairs graduate with academic exposure to
+        <strong>CDSCO, USFDA, EMA</strong> and <strong>ICH guidelines</strong>.
+        Skilled in regulatory documentation, CTD structure, GMP compliance,
+        and product lifecycle management. Seeking entry-level opportunities
+        in Regulatory Affairs and Regulatory Operations for Indian and
+        international pharmaceutical markets.
+    </p>
+
+    <p>
+        📧 Email: yourmail@gmail.com <br>
+        🔗 LinkedIn: linkedin.com/in/yourprofile
+    </p>
+</div>
+
+<footer>
+    © 2026 Bhavadesh Kudikyala | Regulatory Affairs Portfolio
+</footer>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+    <title>About Me | Bhavadesh</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>About Me</h1>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="skills.html">Skills</a>
+    <a href="projects.html">Projects</a>
+    <a href="certifications.html">Certifications</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<div class="container">
+    <p>
+        I am an M.Pharm Regulatory Affairs graduate with a strong interest in
+        pharmaceutical regulations, compliance, and global market approvals.
+        My academic training includes regulatory pathways for India, USA,
+        and Europe.
+    </p>
+
+    <h2>Career Objective</h2>
+    <p>
+        To begin my professional career in Regulatory Affairs by contributing
+        to compliant, high-quality pharmaceutical submissions while expanding
+        my regulatory expertise across global markets.
+    </p>
+</div>
+
+<footer>
+    © 2026 Bhavadesh Kudikyala
+</footer>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Skills | Bhavadesh</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Skills</h1>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="skills.html">Skills</a>
+    <a href="projects.html">Projects</a>
+    <a href="certifications.html">Certifications</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<div class="container">
+    <h2>Regulatory Affairs Skills</h2>
+    <ul>
+        <li>CTD & eCTD Structure</li>
+        <li>Dossier Compilation (Academic)</li>
+        <li>CDSCO, USFDA, EMA overview</li>
+        <li>ICH Guidelines (Q, S, E)</li>
+        <li>GMP Compliance</li>
+        <li>Labeling & Documentation</li>
+    </ul>
+
+    <h2>Technical Skills</h2>
+    <ul>
+        <li>MS Word, Excel, PowerPoint</li>
+        <li>SOP Preparation</li>
+        <li>Literature Review</li>
+    </ul>
+</div>
+
+<footer>
+    © 2026 Bhavadesh Kudikyala
+</footer>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Projects | Bhavadesh</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Projects & Academic Work</h1>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="skills.html">Skills</a>
+    <a href="projects.html">Projects</a>
+    <a href="certifications.html">Certifications</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<div class="container">
+    <h2>M.Pharm Dissertation</h2>
+    <p>
+        <strong>Title:</strong> Your Dissertation Title <br>
+        Regulatory strategy analysis, CTD overview, and approval pathway
+        comparison for Indian and international markets.
+    </p>
+
+    <h2>Academic Case Studies</h2>
+    <ul>
+        <li>India vs US Regulatory Approval Pathways</li>
+        <li>CTD Module-wise Documentation</li>
+        <li>GMP Compliance Case Studies</li>
+    </ul>
+</div>
+
+<footer>
+    © 2026 Bhavadesh Kudikyala
+</footer>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Certifications | Bhavadesh</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Certifications</h1>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="skills.html">Skills</a>
+    <a href="projects.html">Projects</a>
+    <a href="certifications.html">Certifications</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<div class="container">
+    <ul>
+        <li>M.Pharm – Regulatory Affairs</li>
+        <li>GMP / GCP / GDP Training (if any)</li>
+        <li>Regulatory Affairs Workshops & Webinars</li>
+    </ul>
+</div>
+
+<footer>
+    © 2026 Bhavadesh Kudikyala
+</footer>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact | Bhavadesh</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Contact</h1>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="skills.html">Skills</a>
+    <a href="projects.html">Projects</a>
+    <a href="certifications.html">Certifications</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<div class="container">
+    <p>📧 Email: yourmail@gmail.com</p>
+    <p>📱 Phone: +91-XXXXXXXXXX</p>
+    <p>🔗 LinkedIn: linkedin.com/in/yourprofile</p>
+
+    <p>
+        Open to Regulatory Affairs, Regulatory Operations,
+        Documentation & Compliance roles in India and abroad.
+    </p>
+</div>
+
+<footer>
+    © 2026 Bhavadesh Kudikyala
+</footer>
+
+</body>
+</html>
